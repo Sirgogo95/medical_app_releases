@@ -1,0 +1,15 @@
+{
+  "version": "1.0.12",
+  "file": "MediApp-Setup-1.0.12.exe",
+  "url": "https://raw.githubusercontent.com/Sirgogo95/medical_app_releases/main/releases/v1.0.12/MediApp-Setup-1.0.12.exe",
+  "sha256": "4c5e6e2f1e182e8d8399db5a2794e5c9f1a6a428c0112338465a4917df6d23b6",
+  "size": 42353063,
+  "notes": "FR: Argent : prix, factures, paiements, solde du patient, Caisse et reçus. Arbre familial avec chaque lien nommé. Résultats d'analyses : joignez le PDF ou des photos de la feuille, ouvrez-les dans une visionneuse avec zoom et rotation, et laissez l'application lire les valeurs pour vous, même sur une feuille en espagnol. Résumé de consultation imprimable pour le patient, plusieurs pièces d'identité par patient, et Haïti bien écrit.\n\nES: Dinero: precios, facturas, pagos, saldo del paciente, Caja y recibos. Árbol familiar con cada parentesco nombrado. Resultados de análisis: adjunte el PDF o fotos de la hoja, ábralos en un visor con zoom y giro, y deje que la aplicación lea los valores por usted, incluso en una hoja en francés. Resumen de consulta imprimible para el paciente y varios documentos de identidad por paciente.\n\nEN: Money: prices, bills, payments, the patient's balance, Cash desk and receipts. A family tree with every relation named. Lab results: attach the PDF or photos of the sheet, open them in a viewer with zoom and rotation, and let the app read the values for you, even off a Spanish sheet. A printable visit summary for the patient, several identity documents per patient, and Haïti spelled right.",
+  "released": "2026-12-18",
+  "required": false,
+  "notes_i18n": {
+    "fr": "Argent : prix, factures, paiements, solde du patient, Caisse et reçus. Arbre familial avec chaque lien nommé. Résultats d'analyses : joignez le PDF ou des photos de la feuille, ouvrez-les dans une visionneuse avec zoom et rotation, et laissez l'application lire les valeurs pour vous, même sur une feuille en espagnol. Résumé de consultation imprimable pour le patient, plusieurs pièces d'identité par patient, et Haïti bien écrit.",
+    "es": "Dinero: precios, facturas, pagos, saldo del paciente, Caja y recibos. Árbol familiar con cada parentesco nombrado. Resultados de análisis: adjunte el PDF o fotos de la hoja, ábralos en un visor con zoom y giro, y deje que la aplicación lea los valores por usted, incluso en una hoja en francés. Resumen de consulta imprimible para el paciente y varios documentos de identidad por paciente.",
+    "en": "Money: prices, bills, payments, the patient's balance, Cash desk and receipts. A family tree with every relation named. Lab results: attach the PDF or photos of the sheet, open them in a viewer with zoom and rotation, and let the app read the values for you, even off a Spanish sheet. A printable visit summary for the patient, several identity documents per patient, and Haïti spelled right."
+  }
+}
